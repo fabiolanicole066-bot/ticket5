@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+}
+
+.container {
+  width: 320px;
+  margin: 60px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+select, button {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+button {
+  background: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e7e34;
+}
+
+.blocked {
+  color: red;
+  font-weight: bold;
+}
+
+.limited {
+  color: orange;
+  font-weight: bold;
+}
+
+.full {
+  color: green;
+  font-weight: bold;
+}
